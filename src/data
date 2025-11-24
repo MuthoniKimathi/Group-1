@@ -1,0 +1,59 @@
+
+import cap from "./assets/cap.png"
+import jeans from "./assets/jeans.png"
+import menshirt from "./assets/menshirt.png"
+import pumasneaker from "./assets/pumasneaker.png"
+import watches from "./assets/watch.png"
+import nike from "./assets/nikesneaker.png"
+
+
+
+
+
+const products = [
+
+  {
+    id: 1,
+    name: "Cap",
+    price: 500,
+    image: cap,
+    description: "cute,unisex and unique cap",
+  },
+  {
+    id: 2,
+    name: "jeans",
+    price: 1200,
+    image: jeans,
+    description: "skinny jeans for both men and women",
+  },
+  {
+    id: 3,
+    name: "menshirt",
+    price: 1000,
+    image: menshirt,
+    description: "stylish and very unique men's shirt ",
+  },
+  {
+    id: 4,
+    name: "pumasneakers",
+    price: 4000,
+    image: pumasneaker,
+    description: "original puma sneakers size 36 to 45",
+  },
+  {
+    id: 5,
+    name: "Watch",
+    price: 6000,
+    image: watches,
+    description: "stylish and originaml men's watches",
+  },
+  {
+    id: 6,
+    name: "nikesneakers",
+    price: 3500,
+    image: nike,
+    description: "original nikies from size 36 to 45",
+  },
+];
+
+export default products;
